@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sentence-transformers
+numpy
+pandas
+python-dotenv
+openai
+pytest
+httpx
